@@ -1,4 +1,4 @@
-# Data_Cleanser
+# Data Cleanser
 # Patient Health Records – Data Preprocessing and Feature Engineering
 
 ## 1. Project Overview
